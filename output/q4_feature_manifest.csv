@@ -1,0 +1,20 @@
+feature_name,source,earliest_offset_hours,latest_offset_hours,role
+station_name,station at the cutoff,0,0,categorical
+air_temperature_c_t,air temperature at the cutoff,0,0,numeric
+relative_humidity_pct_t,relative humidity at the cutoff,0,0,numeric
+interval_rain_mm_t,interval rain at the cutoff,0,0,numeric
+wind_speed_mps_t,wind speed at the cutoff,0,0,numeric
+maximum_wind_speed_mps_t,maximum wind speed at the cutoff,0,0,numeric
+barometric_pressure_hpa_t,barometric pressure at the cutoff,0,0,numeric
+solar_radiation_w_m2_t,solar radiation at the cutoff,0,0,numeric
+wind_direction_sin_t,"sine of wind direction, 360-degree cycle",0,0,numeric
+wind_direction_cos_t,"cosine of wind direction, 360-degree cycle",0,0,numeric
+air_temperature_lag_1h_c,air temperature 1 hour before the cutoff,-1,-1,numeric
+air_temperature_lag_24h_c,air temperature 24 hours before the cutoff,-24,-24,numeric
+air_temperature_lag_168h_c,air temperature 168 hours before the cutoff,-168,-168,numeric
+air_temperature_mean_past_24h_c,"mean of available air temperatures, cutoff and the 23 preceding hours",-23,0,numeric
+air_temperature_change_1h_c,air temperature at the cutoff minus 1 hour earlier,-1,0,numeric
+target_hour_sin,"sine of target hour in Chicago time, 24-hour cycle",0,0,numeric
+target_hour_cos,"cosine of target hour in Chicago time, 24-hour cycle",0,0,numeric
+target_day_of_year_sin,"sine of target day of year minus one in Chicago time, 366-day cycle",0,0,numeric
+target_day_of_year_cos,"cosine of target day of year minus one in Chicago time, 366-day cycle",0,0,numeric

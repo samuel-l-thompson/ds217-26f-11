@@ -1,0 +1,16 @@
+rule,affected_values,result
+station_and_timestamp,6,rows_rejected
+One rule per sensor: air_temperature_c,0,values_replaced_with_NaN
+One rule per sensor: wet_bulb_temperature_c,0,values_replaced_with_NaN
+One rule per sensor: relative_humidity_pct,0,values_replaced_with_NaN
+One rule per sensor: rain_intensity_mm_per_hour,0,values_replaced_with_NaN
+One rule per sensor: interval_rain_mm,1,values_replaced_with_NaN
+One rule per sensor: total_rain_mm,0,values_replaced_with_NaN
+One rule per sensor: precipitation_type_code,0,values_replaced_with_NaN
+One rule per sensor: wind_direction_deg,0,values_replaced_with_NaN
+One rule per sensor: wind_speed_mps,1,values_replaced_with_NaN
+One rule per sensor: maximum_wind_speed_mps,1,values_replaced_with_NaN
+One rule per sensor: barometric_pressure_hpa,0,values_replaced_with_NaN
+One rule per sensor: solar_radiation_w_m2,0,values_replaced_with_NaN
+One rule per sensor: battery_voltage_v,0,values_replaced_with_NaN
+solar correction,5044,set_to_zero
